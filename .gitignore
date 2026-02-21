@@ -1,0 +1,16 @@
+    # Virtual Environment
+venv/
+env/
+Lib/
+Scripts/
+streamlit_Ollama/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
